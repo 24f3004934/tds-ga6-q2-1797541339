@@ -1,1 +1,3 @@
-# tds-ga6-q2-1797541339
+# TDS GA6 Question 2: The chart without a CSV
+
+Automated submission script and extracted JSON values for the chart.
