@@ -1,0 +1,5 @@
+import json
+import requests
+from bs4 import BeautifulSoup
+
+# Script to fetch, parse, and submit the chart data automatically.
